@@ -98,7 +98,7 @@ A GPU is not required to run the web application.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ParimalAhire/AuthentiMark.git
+git clone https://github.com/lucky-sharma02/AuthentiMark.git
 cd AuthentiMark/authentimark-gui
 ```
 
